@@ -4,7 +4,7 @@ import "./Skills/SkillCard.css"
 
 function Skills() {
     return (
-        <>
+        <div className="SkillsPanel">
           <h2>Programming Languages</h2>
           <div className="SkillCardGrid">
             {languages.map((skill : SkillProp) => (
@@ -38,7 +38,7 @@ function Skills() {
               />
             ))}
           </div>
-        </>
+        </div>
     )
 }
 

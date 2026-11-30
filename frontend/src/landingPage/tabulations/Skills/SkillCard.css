@@ -1,3 +1,9 @@
+.SkillsPanel h2{
+  font-size: 1.5em;
+  border-bottom: var(--color-border) 2px solid;
+  margin-bottom: 1em;
+}
+
 .SkillCardGrid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
