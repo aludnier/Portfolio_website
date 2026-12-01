@@ -1,0 +1,76 @@
+.template {
+  min-height: 100vh;
+  max-width: 60vw;
+  margin: 0 auto;
+  margin-inline: 20vw;
+  padding: clamp(2rem, 6vw, 5rem) 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.template h1 {
+    font-size: 5rem;
+    color: var(--color-accent);
+}
+
+.template h2 {
+    font-size: 3rem;
+    color: var(--color-accent);
+}
+
+.SkillCardGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+
+.imageContainer {
+    display: flex;
+    flex-direction: row;
+    overflow-y: scroll;
+    scrollbar-color: var(--color-accent);
+    flex-shrink: unset;
+    height: 6rem;
+    gap: 2.5em;
+}
+
+.imageContainer img {
+    height: 100%;
+    width: auto;
+    cursor: zoom-in;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .template {
+    padding-inline: 1rem;
+    max-width: 90vw;
+    margin-inline: 5vw;
+  }
+
+  .template h1 {
+    font-size: 3rem;
+  }
+  .template h2 {
+    font-size: 2rem;
+  }
+
+}
