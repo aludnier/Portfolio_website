@@ -1,11 +1,11 @@
 import type { ProjectProps } from "../ProjectTemplate"
 import { findSkill, SkillName } from "../../Skills/skills.config"
 
-import chip4030 from "../../../../../assets/projects_img/4030_Pinout-white.webp"
-import chip4069 from "../../../../../assets/projects_img/4069_Pinout-white.webp"
-import chip4071 from "../../../../../assets/projects_img/4071_Pinout-white.webp"
-import chip4081 from "../../../../../assets/projects_img/4081_Pinout-white.webp"
-import logicGates from "../../../../../assets/projects_img/logicGates.jpeg"
+import chip4030 from "../../../../../assets/projects_img/nts/4030_Pinout-white.webp"
+import chip4069 from "../../../../../assets/projects_img/nts/4069_Pinout-white.webp"
+import chip4071 from "../../../../../assets/projects_img/nts/4071_Pinout-white.webp"
+import chip4081 from "../../../../../assets/projects_img/nts/4081_Pinout-white.webp"
+import logicGates from "../../../../../assets/projects_img/nts/logicGates.jpeg"
 
 export const nanoTekSpice: ProjectProps = {
     title: "NanoTekSpice",

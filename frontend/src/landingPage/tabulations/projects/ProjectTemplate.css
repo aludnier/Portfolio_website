@@ -1,8 +1,14 @@
-.template {
+.projectPage {
+  display: flex;
   min-height: 100vh;
   max-width: 60vw;
   margin: 0 auto;
   margin-inline: 20vw;
+  background-color: var(--color_bg);
+}
+
+.template {
+  width: 75%;
   padding: clamp(2rem, 6vw, 5rem) 1.5rem;
   display: flex;
   flex-direction: column;
@@ -32,18 +38,20 @@
 
 
 .imageContainer {
+    margin-top: 7%;
+    max-height: 93vh;
+    position: relative;
     display: flex;
-    flex-direction: row;
-    overflow-y: scroll;
+    flex-direction: column;
+    overflow-x: scroll;
     scrollbar-color: var(--color-accent);
     flex-shrink: unset;
-    /* height: 6rem; */
     gap: 2.5em;
 }
 
 .imageContainer img {
-    height: 10rem;
-    width: auto;
+    height: auto;
+    width: 20rem;
     cursor: zoom-in;
 }
 
@@ -57,6 +65,7 @@
   z-index: 1000;
   cursor: zoom-out;
 }
+
 .lightbox.open { display: flex; }
 .lightbox img {
   max-width: 90vw;
@@ -65,10 +74,26 @@
 }
 
 @media (max-width: 600px) {
-  .template {
+  .projectPage {
     padding-inline: 1rem;
     max-width: 95vw;
     margin-inline: 2.5vw;
+    flex-direction: column;
+  }
+
+  .projectPage .SkillCardGrid {
+    display: flex;
+    overflow-y: scroll;
+  }
+
+  .template {
+    width: 100%;
+  }
+
+  .imageContainer {
+    flex-direction: row;
+    height: 15rem;
+    width: auto;
   }
 
   .template h1 {

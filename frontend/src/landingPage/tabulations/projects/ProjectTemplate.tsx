@@ -23,14 +23,10 @@ function ProjectTemplate({ title , description, img, skills, links} : ProjectPro
     }
 
     return (
+      <div className="projectPage">
         <div className="template">
           <h1>{title}</h1>
           <p>{description}</p>
-          <div className="imageContainer">
-            {img.map((url: string, index : number) => (
-                <img id={index.toString()} key={url} src={url} onClick={() => openLightbox(url)} />
-            ))}
-          </div>
           <div id="lightbox" className="lightbox" onClick={(event) => event.currentTarget.classList.remove("open")}>
             <img id="lightbox-img" alt=""/>
           </div>
@@ -50,15 +46,21 @@ function ProjectTemplate({ title , description, img, skills, links} : ProjectPro
           {(links.length > 0 ?
             <> 
             <h2>Usefull link :</h2>
-            <li>
+            <ul>
               {links.map((link : Link) => (
-                <ul><a href={link.url} target="_blank"><u>{(link.display.trim() ? link.display : link.url)}</u></a></ul>
+                <li><a href={link.url} target="_blank"><u>{(link.display.trim() ? link.display : link.url)}</u></a></li>
               ))}
-            </li>
+            </ul>
             </>
             : "")
         }
         </div>
+          <div className="imageContainer">
+            {img.map((url: string, index : number) => (
+          <img id={index.toString()} key={url} src={url} onClick={() => openLightbox(url)} />
+          ))}
+        </div>
+      </div>
     )
 }
 
