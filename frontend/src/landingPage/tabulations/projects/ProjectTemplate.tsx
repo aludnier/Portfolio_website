@@ -47,13 +47,12 @@ function ProjectTemplate({ title , description, img, skills, links} : ProjectPro
             ))}
           </div>
 
-
           {(links.length > 0 ?
             <> 
             <h2>Usefull link :</h2>
             <li>
               {links.map((link : Link) => (
-                <ul><a href={link.url} target="_blank">{(link.display.trim() ? link.display : link.url)}</a></ul>
+                <ul><a href={link.url} target="_blank"><u>{(link.display.trim() ? link.display : link.url)}</u></a></ul>
               ))}
             </li>
             </>
