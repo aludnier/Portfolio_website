@@ -1,4 +1,5 @@
 import { projects } from "./projects/project.config"
+import { Link } from "react-router"
 
 function ProjectsList() {
     return (
@@ -6,7 +7,7 @@ function ProjectsList() {
             Project List
             <ul>
                 {projects.map((p) => {
-                    return <li><a href={`Project/${p.title}`}>{p.title}</a></li>
+                    return <li key={p.title}><Link to={`/Project/${p.title}`}>{p.title}</Link></li>
                 })}
             </ul>
         </div>

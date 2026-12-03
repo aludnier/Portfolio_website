@@ -4,12 +4,14 @@ import { projects } from './landingPage/tabulations/projects/project.config'
 import ProjectTemplate from './landingPage/tabulations/projects/ProjectTemplate'
 import "./landingPage/Landing.css"
 
-function ProjectsRoutes() {
+function App() {
   return (
+    <BrowserRouter>
       <Routes>
-        {projects.map((p) => {
-          return <Route 
-            path={`/${p.title}`}
+        <Route path='/' element={<LandingPage/>} />
+        {projects.map((p) => (
+          <Route
+            path={`/Project/${p.title}`}
             key={p.title}
             element={
               <ProjectTemplate
@@ -18,19 +20,10 @@ function ProjectsRoutes() {
                 skills={p.skills}
                 img={p.img}
                 links={p.links}
-              />}
+              />
+            }
           />
-        })}
-      </Routes>
-  )
-}
-
-function App() {
-  return (
-    <BrowserRouter>
-      <Routes>
-        <Route path='/' element={<LandingPage/>} />
-        <Route path='/Project/*' element={<ProjectsRoutes/>}/>
+        ))}
       </Routes>
     </BrowserRouter>
   )
